@@ -1,0 +1,4 @@
+[server]
+# Maximum upload size in MB.
+# Set to a very large value to effectively remove the upload limit.
+maxUploadSize = 10000

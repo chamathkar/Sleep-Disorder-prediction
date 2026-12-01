@@ -1,0 +1,78 @@
+
+# ==============================
+# Python cache files
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ==============================
+# Virtual environments
+# ==============================
+venv/
+.venv/
+env/
+ENV/
+pyvenv.cfg
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Streamlit secrets
+# ==============================
+.streamlit/secrets.toml
+
+# ==============================
+# Environment variables
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Large video / recording files
+# ==============================
+*.mp4
+*.mov
+*.avi
+
+# ==============================
+# Generated model files
+# ==============================
+*.h5
+*.hdf5
+*.keras
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# ==============================
+# Generated logs and temporary files
+# ==============================
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+# Large EEG datasets
+/data/eeg_samples/
+
+# Video recordings
+*.mp4
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+.streamlit/secrets.toml
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

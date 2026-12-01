@@ -1,0 +1,9 @@
+Experiment,Model,Accuracy (%),Macro Precision,Macro Recall,Macro F1
+Original,SVM,94.74,0.9722,0.9167,0.9411
+Original,KNN,89.47,0.8864,0.8864,0.8864
+Original,XGBoost,89.47,0.8841,0.8864,0.8804
+Original,Random Forest,57.89,0.193,0.3333,0.2444
+SMOTE-NC,SVM,94.74,0.9722,0.9167,0.9411
+SMOTE-NC,KNN,86.84,0.8525,0.8712,0.8608
+SMOTE-NC,XGBoost,86.84,0.8259,0.8712,0.8427
+SMOTE-NC,Random Forest,21.05,0.0702,0.3333,0.1159

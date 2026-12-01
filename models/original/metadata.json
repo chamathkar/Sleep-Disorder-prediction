@@ -1,0 +1,29 @@
+{
+    "model": "Support Vector Machine",
+    "experiment": "Original dataset",
+    "test_accuracy": 0.9474,
+    "test_samples": 38,
+    "classes": [
+        "Insomnia",
+        "None",
+        "Sleep Apnea"
+    ],
+    "saved_at": "2026-11-19T13:11:40.987420",
+    "parameters": {
+        "C": 1.0,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 5,
+        "gamma": "scale",
+        "kernel": "poly",
+        "max_iter": -1,
+        "probability": true,
+        "random_state": 42,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+    }
+}

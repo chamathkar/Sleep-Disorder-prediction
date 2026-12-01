@@ -1,0 +1,24 @@
+# ============================================================
+# Sleep Disorder Multi-Modal Screening Platform - Dependencies
+# ============================================================
+
+# Core Application & ML Pipeline Dependencies
+streamlit>=1.32.0
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.12.0
+scikit-learn>=1.4.0
+joblib>=1.3.0
+imbalanced-learn>=0.12.0
+xgboost>=2.0.0
+mne>=1.6.0
+wfdb>=4.1.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Note on Deep Learning:
+# app.py includes a high-performance vectorized NumPy 1D CNN inference engine
+# for the PhysioNet Sleep Apnea model (with bit-for-bit Keras parity down to 1e-8),
+# allowing the complete application to run seamlessly on Python 3.11, 3.12, 3.13, and 3.15.
+# For native TensorFlow execution (supported on Python <= 3.12):
+# tensorflow>=2.15.0; python_version < "3.13"
