@@ -105,7 +105,7 @@ CAPSTONE/
 
 ### 1. Open Terminal or PowerShell in the Project Directory
 ```powershell
-cd "c:\Users\chama\OneDrive\Desktop\CAPSTONE"
+cd "your project path"
 ```
 
 ### 2. Activate the Virtual Environment
